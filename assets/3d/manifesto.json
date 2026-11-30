@@ -1,0 +1,776 @@
+{
+ "versao": 1,
+ "observacao": "Peças low-poly CC0 (Kenney). 'escala' leva cada pacote à escala do motor (1 un. = 1 m; personagem ≈ 1,7 m).",
+ "pacotes": {
+  "mini-characters": {
+   "autor": "Kenney (www.kenney.nl)",
+   "url": "https://kenney.nl/assets/mini-characters",
+   "versao": "2.0",
+   "licenca": "CC0 1.0",
+   "escala": 2.5
+  },
+  "furniture-kit": {
+   "autor": "Kenney (www.kenney.nl)",
+   "url": "https://kenney.nl/assets/furniture-kit",
+   "versao": "2.0",
+   "licenca": "CC0 1.0",
+   "escala": 2.5
+  },
+  "city-kit-suburban": {
+   "autor": "Kenney (www.kenney.nl)",
+   "url": "https://kenney.nl/assets/city-kit-suburban",
+   "versao": "2.0",
+   "licenca": "CC0 1.0",
+   "escala": 7.5
+  },
+  "city-kit-roads": {
+   "autor": "Kenney (www.kenney.nl)",
+   "url": "https://kenney.nl/assets/city-kit-roads",
+   "versao": "2.2",
+   "licenca": "CC0 1.0",
+   "escala": 7.5
+  },
+  "car-kit": {
+   "autor": "Kenney (www.kenney.nl)",
+   "url": "https://kenney.nl/assets/car-kit",
+   "versao": "3.1",
+   "licenca": "CC0 1.0",
+   "escala": 1.1
+  },
+  "nature-kit": {
+   "autor": "Kenney (www.kenney.nl)",
+   "url": "https://kenney.nl/assets/nature-kit",
+   "versao": "2.1",
+   "licenca": "CC0 1.0",
+   "escala": 5.0
+  }
+ },
+ "modelos": {
+  "character_female_a": {
+   "arquivo": "kenney/mini-characters/character-female-a.glb",
+   "pacote": "mini-characters",
+   "categoria": "personagem",
+   "sha256": "10e4f70e4279913b4f78134c9eeb699a11091cd4b452ecccf9d2b27b32206320"
+  },
+  "character_female_d": {
+   "arquivo": "kenney/mini-characters/character-female-d.glb",
+   "pacote": "mini-characters",
+   "categoria": "personagem",
+   "sha256": "788767a12ed89cea1c6b2617be1a9b7ddd999e9ed283baaac7cddfbe69720ccf"
+  },
+  "character_female_e": {
+   "arquivo": "kenney/mini-characters/character-female-e.glb",
+   "pacote": "mini-characters",
+   "categoria": "personagem",
+   "sha256": "265a52129eb18106c16aa25863ef691c97eb959a19b43f63857df933f6439b58"
+  },
+  "character_female_f": {
+   "arquivo": "kenney/mini-characters/character-female-f.glb",
+   "pacote": "mini-characters",
+   "categoria": "personagem",
+   "sha256": "67ec9b7d30a59f292dbd9a864cc4ef118f98b156203f2285addb1ab6997f9106"
+  },
+  "character_male_a": {
+   "arquivo": "kenney/mini-characters/character-male-a.glb",
+   "pacote": "mini-characters",
+   "categoria": "personagem",
+   "sha256": "c1cba637e1d946822df07385fabf9d1bc55255ce19e0e8f7124d767e03987126"
+  },
+  "character_male_b": {
+   "arquivo": "kenney/mini-characters/character-male-b.glb",
+   "pacote": "mini-characters",
+   "categoria": "personagem",
+   "sha256": "81464391ab3291bc78d23c33d5a5313cfab43469285a8e1f02b974aecbd4f943"
+  },
+  "character_male_d": {
+   "arquivo": "kenney/mini-characters/character-male-d.glb",
+   "pacote": "mini-characters",
+   "categoria": "personagem",
+   "sha256": "bded80fb516310186bf151b040696295395043b520a77d09533e20445dd4c02a"
+  },
+  "character_male_e": {
+   "arquivo": "kenney/mini-characters/character-male-e.glb",
+   "pacote": "mini-characters",
+   "categoria": "personagem",
+   "sha256": "7b67dbd3b1873a8182e78b1764db008496e4c3b871db59f45ed224852c238fd4"
+  },
+  "character_male_f": {
+   "arquivo": "kenney/mini-characters/character-male-f.glb",
+   "pacote": "mini-characters",
+   "categoria": "personagem",
+   "sha256": "83fa60802557199778ab606e5ee3b2da2140ef35839ac4fb557ef95dbac9c5d4"
+  },
+  "character_zombie": {
+   "arquivo": "kenney/mini-characters/character-zombie.glb",
+   "pacote": "mini-characters",
+   "categoria": "personagem",
+   "sha256": "f13105173ed2e10abbb83e9935f015cfae8ca0caa125e6444992e9d866ee6b68"
+  },
+  "aid_glasses": {
+   "arquivo": "kenney/mini-characters/aid-glasses.glb",
+   "pacote": "mini-characters",
+   "categoria": "personagem",
+   "sha256": "03beacebbdefe0e3e3871361a54807ac276d22bff76bab5ef1a69daef2f2b97d"
+  },
+  "aid_sunglasses": {
+   "arquivo": "kenney/mini-characters/aid-sunglasses.glb",
+   "pacote": "mini-characters",
+   "categoria": "personagem",
+   "sha256": "991687dd158f7380b7cff367bcccb5396dd7e584242ed8c7d24081bee43359d9"
+  },
+  "item_luggage": {
+   "arquivo": "kenney/mini-characters/item-luggage.glb",
+   "pacote": "mini-characters",
+   "categoria": "personagem",
+   "sha256": "52a43232de521a4131ca0ae2d6956962d55b72e768470834ba5982801557dcca"
+  },
+  "desk": {
+   "arquivo": "kenney/furniture-kit/desk.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "0164fe828f028b321730fb8c74502e353583f751be74da1682d42fff7d3c5a42"
+  },
+  "deskcorner": {
+   "arquivo": "kenney/furniture-kit/deskCorner.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "a6a77ba0083d5ecd34ad50f738867b03ed7b7f469429bb1acc78f423bcc3f034"
+  },
+  "chairdesk": {
+   "arquivo": "kenney/furniture-kit/chairDesk.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "46406619186034cbe92b19b79a5f1a8e3f442a17a70a7524ef2c0ad0f35095c6"
+  },
+  "chair": {
+   "arquivo": "kenney/furniture-kit/chair.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "c8a11eec93e89e31250ba91afc1b8d56c3bec7ae86640fd1239f595ff4180883"
+  },
+  "computerscreen": {
+   "arquivo": "kenney/furniture-kit/computerScreen.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "5942cbad29a2d2b956619569926e81d50a4174403d592fece6556e57632dc643"
+  },
+  "computerkeyboard": {
+   "arquivo": "kenney/furniture-kit/computerKeyboard.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "9d9135789de2120e9f41ce3f0a56dd1b15f40adcc7888739bb842a2d820da322"
+  },
+  "computermouse": {
+   "arquivo": "kenney/furniture-kit/computerMouse.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "d3ad1a923f0f7707ef367bb969eb94c9076e211c98c830ba52e133fadc5cdfc0"
+  },
+  "laptop": {
+   "arquivo": "kenney/furniture-kit/laptop.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "5fa8a1f4a71ab8d82ef64da77a6973ffd350c6d4557516069a4ffd4bb8d808af"
+  },
+  "lampsquareceiling": {
+   "arquivo": "kenney/furniture-kit/lampSquareCeiling.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "57066be51583d83ae60071e8179af275189cb2911ecb9fc24953bb930c8bf118"
+  },
+  "lamproundtable": {
+   "arquivo": "kenney/furniture-kit/lampRoundTable.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "75bb644caaa3da003b4fcad7a931722dd61cd2858aab70cf660021d5061fa1b2"
+  },
+  "lampwall": {
+   "arquivo": "kenney/furniture-kit/lampWall.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "a9679ecd3be05731846f22ade97c37069598ca7a06dd9319f50230e63a1ea83c"
+  },
+  "lampsquarefloor": {
+   "arquivo": "kenney/furniture-kit/lampSquareFloor.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "6466993748d8e184de9ec5b6b0af613867c50c0ce320d1898b1db9e4c27c2561"
+  },
+  "wall": {
+   "arquivo": "kenney/furniture-kit/wall.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "69273d5d623bddfce41d12d4e5eeb5621ea04f1edcbd8f35c00a60c2fd3258b7"
+  },
+  "wallwindow": {
+   "arquivo": "kenney/furniture-kit/wallWindow.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "166a10fddb8a78d942bc2791186913f7015dfee8501d20efd7a7b8f196fc5c3e"
+  },
+  "walldoorway": {
+   "arquivo": "kenney/furniture-kit/wallDoorway.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "a55be1da05aa80c74749d0c38bd093fa5e2b1eaf21cbc9a7c3a0e6fbcfbe38e2"
+  },
+  "wallcorner": {
+   "arquivo": "kenney/furniture-kit/wallCorner.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "0e6521caee1f9282784c52e0f651084e49f575b091ad97bf25540b8049757aef"
+  },
+  "doorway": {
+   "arquivo": "kenney/furniture-kit/doorway.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "08983e299822140d580eb55d4b4e4e4552c37bb6e88571e41d2b7b5d2eef987e"
+  },
+  "doorwayopen": {
+   "arquivo": "kenney/furniture-kit/doorwayOpen.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "cf05e165ea26dbbeaab4dc6296c143ef5f5a001e2ab5af9cd4fd65739408317e"
+  },
+  "floorfull": {
+   "arquivo": "kenney/furniture-kit/floorFull.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "99fc5df646d8dc605d6fe35001fe5b15bb7b269cc5c65f4f7793fbc76ff3d822"
+  },
+  "bedsingle": {
+   "arquivo": "kenney/furniture-kit/bedSingle.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "ca00c63f9a12da3138d902b2f5f18e0360fb6e8a5ac42ccb4bc3f185724b65d1"
+  },
+  "beddouble": {
+   "arquivo": "kenney/furniture-kit/bedDouble.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "c49b33e7d797d2ba1111895587dba7ff63b17a712eb9b4ceeb40a598f73e476c"
+  },
+  "sidetable": {
+   "arquivo": "kenney/furniture-kit/sideTable.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "8227810584f7d37582e4e9ec821c56f1dc54b99c88a8dc74242ea3b7402bc472"
+  },
+  "bookcaseclosed": {
+   "arquivo": "kenney/furniture-kit/bookcaseClosed.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "9d210448de5e1179541da895450bbc7a39f4cd673d677654cd6b134e4ea0e047"
+  },
+  "bookcaseopen": {
+   "arquivo": "kenney/furniture-kit/bookcaseOpen.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "750702218d68c062b15dfef6ab06a4014d1cfa8bd05f02e57c53b7e13bec157c"
+  },
+  "loungesofa": {
+   "arquivo": "kenney/furniture-kit/loungeSofa.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "1886b811c0d3ad0d8525a4fd43adf4112c497c8e0ed906f06877ca3517f4c7dd"
+  },
+  "tablecoffee": {
+   "arquivo": "kenney/furniture-kit/tableCoffee.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "e38bea760fbd514efbb75528d09b4752c91af44677bbb97e6d4386c263525179"
+  },
+  "televisionmodern": {
+   "arquivo": "kenney/furniture-kit/televisionModern.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "d89519ad0a5f28b5b0dccb0d83209dccf610cda959578238dd21bbf9e219cfc6"
+  },
+  "televisionvintage": {
+   "arquivo": "kenney/furniture-kit/televisionVintage.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "eb144cc8fb1e7f761e3665226e4266c8868679421d21d6548f24d2abad7c67cf"
+  },
+  "coatrackstanding": {
+   "arquivo": "kenney/furniture-kit/coatRackStanding.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "d8231c22dab63ceb9fc8678f6c8ceafc62afa8726b51a73b4ce349043d3cdc91"
+  },
+  "trashcan": {
+   "arquivo": "kenney/furniture-kit/trashcan.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "e0ccc1fe50cbd05386477fdff527171d1cf7c0de2ba7ff3233f8d9561feb2561"
+  },
+  "pottedplant": {
+   "arquivo": "kenney/furniture-kit/pottedPlant.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "5b760eda2766f75fda36b2c5df652a1662f82981ef64cd8fa7fe7bcd386b3a15"
+  },
+  "cardboardboxclosed": {
+   "arquivo": "kenney/furniture-kit/cardboardBoxClosed.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "4af079dca52960912764574950f0549ff2ae1224b3db1528718629473a2d5d81"
+  },
+  "cardboardboxopen": {
+   "arquivo": "kenney/furniture-kit/cardboardBoxOpen.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "960da412564774c75e7b32f9af0100895e1edb877fc1e70dd34ee2422a2196d4"
+  },
+  "kitchenfridge": {
+   "arquivo": "kenney/furniture-kit/kitchenFridge.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "8af4f4bbb1b5525ad8226e97926a5af60fa8fb20a3cb74dbda5328a9d320dbab"
+  },
+  "kitchencabinet": {
+   "arquivo": "kenney/furniture-kit/kitchenCabinet.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "7238c57778935ae25db5e57e9f7af3ba7068c71b005ff7cfbff3b6f3b1a13200"
+  },
+  "kitchensink": {
+   "arquivo": "kenney/furniture-kit/kitchenSink.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "7b9610277d71f00dcf1bba49cf4d98d77ce5177e84bf76c7da2f8893e542f743"
+  },
+  "rugrectangle": {
+   "arquivo": "kenney/furniture-kit/rugRectangle.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "a989d2d59c04e3071e0c90388b113a9a8f339ce1814ef984c51cb6dcd7c8e0eb"
+  },
+  "bench": {
+   "arquivo": "kenney/furniture-kit/bench.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "ba05a6d23a5a5a44da016757632070e47ff7587ce10e2f6d6d52328b4cf5489b"
+  },
+  "plantsmall1": {
+   "arquivo": "kenney/furniture-kit/plantSmall1.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "2b9c022feb47be857b2c4fdc29f36522766ba9b70c578c31d7c05d71b4377d15"
+  },
+  "radio": {
+   "arquivo": "kenney/furniture-kit/radio.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "1ba93d6ba6f049750853b4652b92f286f2898e527695a0705b75cc7615897fed"
+  },
+  "table": {
+   "arquivo": "kenney/furniture-kit/table.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "ff1a94498d023957f4bc3ff6f55a7a82977d336dbf01a573b3364f03afe5ff61"
+  },
+  "chaircushion": {
+   "arquivo": "kenney/furniture-kit/chairCushion.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "33544228984857f2cb502b58452fed72157335f9b1caf29e96da5c9094c53fdc"
+  },
+  "stairs": {
+   "arquivo": "kenney/furniture-kit/stairs.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "b442f997583e417fcb32ec89470ecc441b0556f416d3afe00e3f18c806e556a0"
+  },
+  "bathroommirror": {
+   "arquivo": "kenney/furniture-kit/bathroomMirror.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "940b986894101ea59b50541554b6dc608a22b133057975849259009012984175"
+  },
+  "toilet": {
+   "arquivo": "kenney/furniture-kit/toilet.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "16165cfd03c56c2cb443b800570810a22ef770f65e7a468f6761d9dc14eaaeae"
+  },
+  "washer": {
+   "arquivo": "kenney/furniture-kit/washer.glb",
+   "pacote": "furniture-kit",
+   "categoria": "interior",
+   "sha256": "0c9704df1817d2699b72305b96cde097c9558bacabaef2fd5ab1ff4c03b81abf"
+  },
+  "building_type_a": {
+   "arquivo": "kenney/city-kit-suburban/building-type-a.glb",
+   "pacote": "city-kit-suburban",
+   "categoria": "exterior",
+   "sha256": "49f32e20b9dcd24b1c8f6d6488807b8c8cb684cbb595bfb0bb36ad903e470faa"
+  },
+  "building_type_b": {
+   "arquivo": "kenney/city-kit-suburban/building-type-b.glb",
+   "pacote": "city-kit-suburban",
+   "categoria": "exterior",
+   "sha256": "a964a10c51bb334be677657fd8fa483531974dd15b4243575990192818e2300e"
+  },
+  "building_type_c": {
+   "arquivo": "kenney/city-kit-suburban/building-type-c.glb",
+   "pacote": "city-kit-suburban",
+   "categoria": "exterior",
+   "sha256": "86a69f30f1a09461283e158514945ae5cc9d56357b0ddc83a9a3f0eecd113591"
+  },
+  "building_type_d": {
+   "arquivo": "kenney/city-kit-suburban/building-type-d.glb",
+   "pacote": "city-kit-suburban",
+   "categoria": "exterior",
+   "sha256": "a41cd28265b2b224e700373c3a8356562619699998b7fa4d70ed41de629a6731"
+  },
+  "building_type_e": {
+   "arquivo": "kenney/city-kit-suburban/building-type-e.glb",
+   "pacote": "city-kit-suburban",
+   "categoria": "exterior",
+   "sha256": "9ec43994c8c332b1ae5b058d8b9646255831fd91047c1a35b1fc1ecae4c082fc"
+  },
+  "building_type_f": {
+   "arquivo": "kenney/city-kit-suburban/building-type-f.glb",
+   "pacote": "city-kit-suburban",
+   "categoria": "exterior",
+   "sha256": "6f778f50d7f03c86f9a018e428cf8ffdd9e918df09954c0651d1c9559584a22b"
+  },
+  "building_type_g": {
+   "arquivo": "kenney/city-kit-suburban/building-type-g.glb",
+   "pacote": "city-kit-suburban",
+   "categoria": "exterior",
+   "sha256": "f497a7bc3a8e6b6273ba99f090042d1cfb3141da57d3c51998c57a479a0ece11"
+  },
+  "building_type_h": {
+   "arquivo": "kenney/city-kit-suburban/building-type-h.glb",
+   "pacote": "city-kit-suburban",
+   "categoria": "exterior",
+   "sha256": "b8b8eb7a50f85fa20b4862723e133157f553d69a0daad39b850ddbd2099ebb84"
+  },
+  "fence": {
+   "arquivo": "kenney/city-kit-suburban/fence.glb",
+   "pacote": "city-kit-suburban",
+   "categoria": "exterior",
+   "sha256": "073bd2000ac51879516d49f835d5156dac4d5038085380b1232858fc3f562d02"
+  },
+  "fence_1x3": {
+   "arquivo": "kenney/city-kit-suburban/fence-1x3.glb",
+   "pacote": "city-kit-suburban",
+   "categoria": "exterior",
+   "sha256": "b4f1b79a844381c29199df417dc4fe17c2eaa1b8aa719aaaa24a7f61687a3ca9"
+  },
+  "fence_low": {
+   "arquivo": "kenney/city-kit-suburban/fence-low.glb",
+   "pacote": "city-kit-suburban",
+   "categoria": "exterior",
+   "sha256": "fe0272d73820bb4c8db3bed408a28cbd5c042da1373142bd13122a1ac9d1a168"
+  },
+  "tree_large": {
+   "arquivo": "kenney/city-kit-suburban/tree-large.glb",
+   "pacote": "city-kit-suburban",
+   "categoria": "exterior",
+   "sha256": "16d1f95c149bc727a953a473cf20bf21de9bf1a88747c4f9d2eeb4ac7d43e291"
+  },
+  "tree_small": {
+   "arquivo": "kenney/city-kit-suburban/tree-small.glb",
+   "pacote": "city-kit-suburban",
+   "categoria": "exterior",
+   "sha256": "5f63359e5f392609d7617cc98070855ca1ffd4f4b4bc3978a5ff56ece88a58d6"
+  },
+  "planter": {
+   "arquivo": "kenney/city-kit-suburban/planter.glb",
+   "pacote": "city-kit-suburban",
+   "categoria": "exterior",
+   "sha256": "a876e87d908f0397dcaf94b7705835447825c4c5b39195319535415386542c17"
+  },
+  "path_long": {
+   "arquivo": "kenney/city-kit-suburban/path-long.glb",
+   "pacote": "city-kit-suburban",
+   "categoria": "exterior",
+   "sha256": "af6869e19f9922e84df23a48795618f03565587dc2c397bd84cf1f066cfa39d5"
+  },
+  "driveway_long": {
+   "arquivo": "kenney/city-kit-suburban/driveway-long.glb",
+   "pacote": "city-kit-suburban",
+   "categoria": "exterior",
+   "sha256": "d6fc46e8a5363c87b616eaa65c5dbcffa9026b8af47f979dc6c38cfa91f53459"
+  },
+  "road_straight": {
+   "arquivo": "kenney/city-kit-roads/road-straight.glb",
+   "pacote": "city-kit-roads",
+   "categoria": "exterior",
+   "sha256": "f8f744fb6fc96dedd5ad1f763b550166f2624a3757bf36b4b39969d2e7cacac5"
+  },
+  "road_crossroad": {
+   "arquivo": "kenney/city-kit-roads/road-crossroad.glb",
+   "pacote": "city-kit-roads",
+   "categoria": "exterior",
+   "sha256": "2dc52a28cf89ec88025a047c0f6fff4c643f16b0f50f0e9a1140f16230c28b12"
+  },
+  "road_bend": {
+   "arquivo": "kenney/city-kit-roads/road-bend.glb",
+   "pacote": "city-kit-roads",
+   "categoria": "exterior",
+   "sha256": "9752f63448c8e7a3d30ca2e0e1bb6784c5adb72b56a2b05667be8d546c1674bc"
+  },
+  "road_end": {
+   "arquivo": "kenney/city-kit-roads/road-end.glb",
+   "pacote": "city-kit-roads",
+   "categoria": "exterior",
+   "sha256": "bdf62518cfcc2c1a1425a4c8bc845e8e344f9c8b34dfb364b6b7d442e6171f11"
+  },
+  "road_intersection": {
+   "arquivo": "kenney/city-kit-roads/road-intersection.glb",
+   "pacote": "city-kit-roads",
+   "categoria": "exterior",
+   "sha256": "fdf4f213abe41ddfe2a7e798a0ef1c3de5b7a68143e21c44f1893985ec6aae58"
+  },
+  "light_square": {
+   "arquivo": "kenney/city-kit-roads/light-square.glb",
+   "pacote": "city-kit-roads",
+   "categoria": "exterior",
+   "sha256": "6230d136c8883d7f9bc1b86f0309077e452e26e5e1e587ef1b77abef3c5f047c"
+  },
+  "light_curved": {
+   "arquivo": "kenney/city-kit-roads/light-curved.glb",
+   "pacote": "city-kit-roads",
+   "categoria": "exterior",
+   "sha256": "154dcce9d58ec2cd165e26c91a89c97bdd2838cf06d255099b3570df84f82ec6"
+  },
+  "light_square_double": {
+   "arquivo": "kenney/city-kit-roads/light-square-double.glb",
+   "pacote": "city-kit-roads",
+   "categoria": "exterior",
+   "sha256": "b6d0441f7ef65ddc7baefe83de93d00f7df8343f89c5ee6b7b19e732386e29ad"
+  },
+  "electricity_pole": {
+   "arquivo": "kenney/city-kit-roads/electricity-pole.glb",
+   "pacote": "city-kit-roads",
+   "categoria": "exterior",
+   "sha256": "08c9b924e297eaa46bbd79ac09795c045848a4e38a72b2ce4f973517f840c2d3"
+  },
+  "construction_cone": {
+   "arquivo": "kenney/city-kit-roads/construction-cone.glb",
+   "pacote": "city-kit-roads",
+   "categoria": "exterior",
+   "sha256": "50ceae45cd1d71f738a8f7c40f8b6b46f360063c2754bf717aae54013d6f2ee4"
+  },
+  "construction_barrier": {
+   "arquivo": "kenney/city-kit-roads/construction-barrier.glb",
+   "pacote": "city-kit-roads",
+   "categoria": "exterior",
+   "sha256": "906f73a6d62d8de58a4c5a19e76ff95b460c42b37e5fa37478b8612f06793f26"
+  },
+  "dumpster": {
+   "arquivo": "kenney/city-kit-roads/dumpster.glb",
+   "pacote": "city-kit-roads",
+   "categoria": "exterior",
+   "sha256": "d87d4a812567d0e8b91c545387d758aa18f7652eb8fc0aed2513a83abb988dd6"
+  },
+  "road_sign_warning": {
+   "arquivo": "kenney/city-kit-roads/road-sign-warning.glb",
+   "pacote": "city-kit-roads",
+   "categoria": "exterior",
+   "sha256": "db8049a51eb60c77e40253e8b5a9d41359a49d2a9083223dce361cfb0605c3a9"
+  },
+  "road_sign_stop": {
+   "arquivo": "kenney/city-kit-roads/road-sign-stop.glb",
+   "pacote": "city-kit-roads",
+   "categoria": "exterior",
+   "sha256": "0991181f37171daf8d2501e436a688e46ea2bcebb5e27aa451640fcbaab107ef"
+  },
+  "traffic_light": {
+   "arquivo": "kenney/city-kit-roads/traffic-light.glb",
+   "pacote": "city-kit-roads",
+   "categoria": "exterior",
+   "sha256": "6c9ee253b7370e1043168493b2e662b349484a0cdd02100cff04d9d8d1bd9abb"
+  },
+  "sedan": {
+   "arquivo": "kenney/car-kit/sedan.glb",
+   "pacote": "car-kit",
+   "categoria": "veiculo",
+   "sha256": "b532ea7d2c59f7f6b22b138cf1955218a2c1898f1cea932af4d3fd563c3959b7"
+  },
+  "police": {
+   "arquivo": "kenney/car-kit/police.glb",
+   "pacote": "car-kit",
+   "categoria": "veiculo",
+   "sha256": "a617b880594f56239b7ac4cf6fd4d74ebdae3ba6c5d842e77c76a5906eff352a"
+  },
+  "van": {
+   "arquivo": "kenney/car-kit/van.glb",
+   "pacote": "car-kit",
+   "categoria": "veiculo",
+   "sha256": "ed4ed56e8e5ed98db050af09ed2062b3b6bb7b93eab1e563cb6774b387b233a1"
+  },
+  "taxi": {
+   "arquivo": "kenney/car-kit/taxi.glb",
+   "pacote": "car-kit",
+   "categoria": "veiculo",
+   "sha256": "3803539718ffd3b84b515dbce8ed6b489f1ff5be58edb1903d2c5db5c584bdc7"
+  },
+  "suv": {
+   "arquivo": "kenney/car-kit/suv.glb",
+   "pacote": "car-kit",
+   "categoria": "veiculo",
+   "sha256": "9df31f6e89e927a8176fc792aa125f0b19dc1ba29d2025bfef7c4f4d6ab1778a"
+  },
+  "ambulance": {
+   "arquivo": "kenney/car-kit/ambulance.glb",
+   "pacote": "car-kit",
+   "categoria": "veiculo",
+   "sha256": "9e429e2b6202c0d78d0c38b2adbaae6b77716bb2a0f6fbb2811556e1fb31edba"
+  },
+  "hatchback_sports": {
+   "arquivo": "kenney/car-kit/hatchback-sports.glb",
+   "pacote": "car-kit",
+   "categoria": "veiculo",
+   "sha256": "bd5c9d4c3b4bdd254a66b8426563a68b1487ae7a5076df3a2488e6ffed7be64f"
+  },
+  "tree_pinetalla": {
+   "arquivo": "kenney/nature-kit/tree_pineTallA.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "e0a56eb196d8a64ba86c7304d607136e17e6f9ad748dffcf86bd53b18b91b196"
+  },
+  "tree_pinetallb": {
+   "arquivo": "kenney/nature-kit/tree_pineTallB.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "49b54146351e1e009e97ee592f997a90a16b10c5467baf734d352df1cddec5d1"
+  },
+  "tree_pinerounda": {
+   "arquivo": "kenney/nature-kit/tree_pineRoundA.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "7dc9711f31585eafdcb965d0649c30af5e19f2def1955f7a915081d30759ef8e"
+  },
+  "tree_pinedefaulta": {
+   "arquivo": "kenney/nature-kit/tree_pineDefaultA.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "60d8f352fa3659ed275e06cbddfecf8f92c8effe2977c2f2d7b29b6c9b582e46"
+  },
+  "tree_oak_dark": {
+   "arquivo": "kenney/nature-kit/tree_oak_dark.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "f2c455bb433fe98522d1b9391d5b587e7324176ecaee29ceefe55350a7e3fd47"
+  },
+  "tree_default_dark": {
+   "arquivo": "kenney/nature-kit/tree_default_dark.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "f2dc452b8fa98e68e3f892526b7d3f5e8d27d6acf4dd3c6f4b3795d64b879cce"
+  },
+  "tree_thin_dark": {
+   "arquivo": "kenney/nature-kit/tree_thin_dark.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "8f12bf461e38c43866ddfeaa56f77fadaa56425642bcb2e71dcf3c5c74abab47"
+  },
+  "tree_detailed_dark": {
+   "arquivo": "kenney/nature-kit/tree_detailed_dark.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "1e2211dc6483b1d8a32130c3441afa108d4075f0d851825620fba85d2dc6e5d7"
+  },
+  "rock_largea": {
+   "arquivo": "kenney/nature-kit/rock_largeA.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "6dd15390fd96501dcd1454765a17ba61dbbd8d47705dfe5149c8dd92b353ce25"
+  },
+  "rock_largeb": {
+   "arquivo": "kenney/nature-kit/rock_largeB.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "caa8b025833d4dabf6d98fe2e96cf2fbd886693ac990df0db75f9d827194374b"
+  },
+  "rock_talla": {
+   "arquivo": "kenney/nature-kit/rock_tallA.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "88250f236a3b75f8b55c1d8afb6af020f8a91b1e81f9fb51f7ef513420d45a2d"
+  },
+  "rock_smalla": {
+   "arquivo": "kenney/nature-kit/rock_smallA.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "df9fff9d711e61370e8df0caa2514c89b8f8a8dc6c6fafaf4eb2ec79c5ae07c1"
+  },
+  "grass_large": {
+   "arquivo": "kenney/nature-kit/grass_large.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "af49a595624abca7249824eeefb944d4baf974abeeb5b16110d175da3563d6cd"
+  },
+  "grass": {
+   "arquivo": "kenney/nature-kit/grass.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "260e41d3e5f2472492ed7b475c5b92a30b13ce2bad408535b5ff50574d4575e7"
+  },
+  "plant_bush": {
+   "arquivo": "kenney/nature-kit/plant_bush.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "ae7b1beb39e242b13f5f29e3ec23ef21034b814f82297b8aa00a9bf4e1b09590"
+  },
+  "plant_bushlarge": {
+   "arquivo": "kenney/nature-kit/plant_bushLarge.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "10e1d9fbf29d96d1d1a56fb2ce25ae66537505101759229afe01ae22c6c45e02"
+  },
+  "mushroom_redgroup": {
+   "arquivo": "kenney/nature-kit/mushroom_redGroup.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "29f02df0589dd2b09e8d2aff6a4662394dac5cfcf1fec701640dcbd6127e0802"
+  },
+  "ground_grass": {
+   "arquivo": "kenney/nature-kit/ground_grass.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "da741e8ab34ca70c0c85ccda21538558a798188db2f1e265885bcdd226a5cca2"
+  },
+  "path_stone": {
+   "arquivo": "kenney/nature-kit/path_stone.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "06f2eb4f914df4dd419b7fb33e81059bc0b1a5b941a193b7c9f8ffd8851146c5"
+  },
+  "sign": {
+   "arquivo": "kenney/nature-kit/sign.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "c658c21672ecd63c5d3e53f06f875d68e6509edb1ab7e3b75374df7c61e7dd0c"
+  },
+  "stump_old": {
+   "arquivo": "kenney/nature-kit/stump_old.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "4c2d2da34804c1662c6a776a9d60fe4449e6f6fdd50914bfec7d5cca3e9ceddb"
+  },
+  "hanging_moss": {
+   "arquivo": "kenney/nature-kit/hanging_moss.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "2124c2d038054f1ea89d470a6095d35c2fbdb2674916db93400ea6ed5f499cb0"
+  },
+  "statue_obelisk": {
+   "arquivo": "kenney/nature-kit/statue_obelisk.glb",
+   "pacote": "nature-kit",
+   "categoria": "natureza",
+   "sha256": "e18013044ad6453a1850226be29f63c37d67e0002141f5f6a4d14a46bde69e00"
+  }
+ },
+ "texturas": {
+  "kenney/car-kit/Textures/colormap.png": "f3622a03a20c6696065cae9cbe391351be873508af190c2ebd1d420c055787a5",
+  "kenney/city-kit-roads/Textures/colormap.png": "a48e2962661ae44368ffddf3054f80ed8491d082b757dcc3011184cd9a98b185",
+  "kenney/city-kit-suburban/Textures/colormap.png": "9b5de86078c25ef02351a80d35ff3c978693a1044565b73eedd9ae9b5b80665d",
+  "kenney/mini-characters/Textures/colormap.png": "3aba07b39c13e9fa9a02cba6246fdd9d711bb15702e00e10ad84595b25452f95"
+ }
+}
