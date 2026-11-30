@@ -12,11 +12,14 @@
 # - permissions mínimas e actions de terceiros fixadas por SHA de commit;
 # - runner ubuntu-latest PADRÃO (nunca "larger runners": esses são pagos até em repositório público).
 name: render-3d
+# id opaco no nome do run (o escritório acha o run do workflow_dispatch de reserva por ele; nada de título)
+run-name: "${{ github.event_name == 'workflow_dispatch' && format('render: {0}', inputs.trabalho) || github.event.head_commit.message }}"
 
 on:
   push:
+    # E7.6.1 (correção): SEM filtro de paths. Cada trabalho é um commit ÓRFÃO; entre dois órfãos seguidos o GitHub não
+    # calcula a diferença e o filtro pulava o workflow (só o 1º trabalho rodava). O fila-render só recebe trabalhos.
     branches: [fila-render]
-    paths: ["trabalhos/**"]
   workflow_dispatch:
     inputs:
       trabalho:
@@ -36,12 +39,12 @@ env:
 jobs:
   planejar:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     outputs:
       id: ${{ steps.trabalho.outputs.id }}
       matriz: ${{ steps.trabalho.outputs.matriz }}
     steps:
-      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 (Node 24)
         with:
           fetch-depth: 1
           persist-credentials: false
@@ -86,6 +89,40 @@ jobs:
           PY
           rm -f "$RUNNER_TEMP/trabalho.json"
 
+      - name: Restaurar o Blender ${{ env.BLENDER_VERSAO }} do cache
+        id: cache-blender
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0 (Node 24)
+        with:
+          path: ~/blender
+          key: blender-${{ env.BLENDER_VERSAO }}-linux-x64
+
+      - name: Baixar o Blender UMA vez por run (versão fixa, SHA-256 conferido)
+        if: steps.cache-blender.outputs.cache-hit != 'true'
+        run: |
+          # E7.6.1 (correção): até 4 tentativas com espera crescente (5, 15, 45 s), alternando entre download.blender.org e
+          # dois espelhos oficiais da Blender Foundation; o SHA-256 fixo é conferido SEMPRE, venha de onde vier.
+          ARQ="blender-${BLENDER_VERSAO}-linux-x64.tar.xz"
+          CAMINHO="release/Blender${BLENDER_VERSAO%.*}/$ARQ"
+          ORIGENS=(https://download.blender.org https://ftp.nluug.nl/pub/graphics/blender https://mirrors.ocf.berkeley.edu/blender https://download.blender.org)
+          ESPERAS=(0 5 15 45)
+          ok=0
+          for t in 0 1 2 3; do
+            sleep "${ESPERAS[$t]}"
+            echo "tentativa $((t + 1)) de 4: ${ORIGENS[$t]}"
+            if curl -fsSL --connect-timeout 20 -o "/tmp/$ARQ" "${ORIGENS[$t]}/$CAMINHO" \
+               && echo "${BLENDER_SHA256}  /tmp/$ARQ" | sha256sum -c -; then ok=1; break; fi
+            rm -f "/tmp/$ARQ"
+          done
+          if [ "$ok" != 1 ]; then echo "não consegui baixar o Blender ${BLENDER_VERSAO} (4 tentativas, 3 origens)"; exit 1; fi
+          rm -rf ~/blender && mkdir -p ~/blender && tar -xf "/tmp/$ARQ" -C ~/blender --strip-components=1 && rm "/tmp/$ARQ"
+
+      - name: Guardar o Blender no cache (as partes só restauram)
+        if: steps.cache-blender.outputs.cache-hit != 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0 (Node 24)
+        with:
+          path: ~/blender
+          key: blender-${{ env.BLENDER_VERSAO }}-linux-x64
+
   render:
     needs: planejar
     runs-on: ubuntu-latest
@@ -101,7 +138,7 @@ jobs:
       MESA_SHADER_CACHE_MAX_SIZE: 1G
     steps:
       - name: Código de render e assets CC0
-        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 (Node 24)
         with:
           fetch-depth: 1
           persist-credentials: false
@@ -124,27 +161,39 @@ jobs:
           cd backend && "$HOME/py/bin/python" -m estudio3d.cofre decifrar "../trabalhos/${ID}/trabalho.enc" "$RUNNER_TEMP/trabalho.json"
           echo "núcleos do runner: $(nproc) · memória: $(free -g | awk '/Mem/{print $2}') GB"
 
-      - name: Cache do Blender ${{ env.BLENDER_VERSAO }}
+      - name: Blender ${{ env.BLENDER_VERSAO }} (restaurado do cache que o planejar salvou)
         id: cache-blender
-        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0 (Node 24)
         with:
           path: ~/blender
           key: blender-${{ env.BLENDER_VERSAO }}-linux-x64
 
       - name: Cache dos shaders compilados (Mesa)
-        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0 (Node 24)
         with:
           path: /home/runner/.cache/mesa_shader
           key: mesa-${{ env.BLENDER_VERSAO }}-${{ hashFiles('backend/estudio3d/blender/cena_blender.py') }}
           restore-keys: mesa-${{ env.BLENDER_VERSAO }}-
 
-      - name: Baixar o Blender (versão fixa, SHA-256 conferido)
+      - name: Baixar o Blender (só se o cache não voltou)
         if: steps.cache-blender.outputs.cache-hit != 'true'
         run: |
+          # E7.6.1 (correção): até 4 tentativas com espera crescente (5, 15, 45 s), alternando entre download.blender.org e
+          # dois espelhos oficiais da Blender Foundation; o SHA-256 fixo é conferido SEMPRE, venha de onde vier.
           ARQ="blender-${BLENDER_VERSAO}-linux-x64.tar.xz"
-          curl -fsSL -o "/tmp/$ARQ" "https://download.blender.org/release/Blender${BLENDER_VERSAO%.*}/$ARQ"
-          echo "${BLENDER_SHA256}  /tmp/$ARQ" | sha256sum -c -
-          mkdir -p ~/blender && tar -xf "/tmp/$ARQ" -C ~/blender --strip-components=1 && rm "/tmp/$ARQ"
+          CAMINHO="release/Blender${BLENDER_VERSAO%.*}/$ARQ"
+          ORIGENS=(https://download.blender.org https://ftp.nluug.nl/pub/graphics/blender https://mirrors.ocf.berkeley.edu/blender https://download.blender.org)
+          ESPERAS=(0 5 15 45)
+          ok=0
+          for t in 0 1 2 3; do
+            sleep "${ESPERAS[$t]}"
+            echo "tentativa $((t + 1)) de 4: ${ORIGENS[$t]}"
+            if curl -fsSL --connect-timeout 20 -o "/tmp/$ARQ" "${ORIGENS[$t]}/$CAMINHO" \
+               && echo "${BLENDER_SHA256}  /tmp/$ARQ" | sha256sum -c -; then ok=1; break; fi
+            rm -f "/tmp/$ARQ"
+          done
+          if [ "$ok" != 1 ]; then echo "não consegui baixar o Blender ${BLENDER_VERSAO} (4 tentativas, 3 origens)"; exit 1; fi
+          rm -rf ~/blender && mkdir -p ~/blender && tar -xf "/tmp/$ARQ" -C ~/blender --strip-components=1 && rm "/tmp/$ARQ"
 
       - name: Bibliotecas de OpenGL por software (EEVEE sem GPU)
         run: |
@@ -193,7 +242,7 @@ jobs:
 
       - name: Devolver as cenas prontas (artifact cifrado, 1 dia)
         if: always()
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2 (Node 24)
         with:
           name: render-${{ env.ID }}-parte-${{ matrix.parte.k }}
           path: saida/*.enc
