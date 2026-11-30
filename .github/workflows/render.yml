@@ -1,0 +1,201 @@
+# E7.6.1 — Render 3D em repositório PÚBLICO (runner padrão do GitHub Actions: grátis em repositório público).
+#
+# ARQUIVO GERADO PELO ESCRITÓRIO (backend/estudio3d/publico/render.yml no repositório privado). Não edite à mão: o
+# escritório publica de novo a cada mudança do código de render.
+#
+# Segurança (o log e os artifacts deste repositório são visíveis para qualquer pessoa):
+# - entrada: trabalhos/<id>/trabalho.enc, cifrado (Fernet) com o secret RENDER_CHAVE; decifrado só dentro do runner;
+# - saída: CADA arquivo do artifact é cifrado com a mesma chave ANTES do upload (só sobe *.enc);
+# - log sem conteúdo (RENDER_PUBLICO=1): só contagens, ids de cena, quadros, tempos e núcleos;
+# - gatilhos: só push no branch fila-render e workflow_dispatch. NENHUM gatilho de pull request ou comentário: fork
+#   nenhum recebe o secret nem dispara render;
+# - permissions mínimas e actions de terceiros fixadas por SHA de commit;
+# - runner ubuntu-latest PADRÃO (nunca "larger runners": esses são pagos até em repositório público).
+name: render-3d
+
+on:
+  push:
+    branches: [fila-render]
+    paths: ["trabalhos/**"]
+  workflow_dispatch:
+    inputs:
+      trabalho:
+        description: "id do trabalho (pasta trabalhos/<id> no branch fila-render)"
+        required: true
+
+permissions:
+  contents: read
+  actions: read
+
+env:
+  BLENDER_VERSAO: "4.5.15"
+  BLENDER_SHA256: "0d2b8bb2efe97e6c8eb57de6b7322f8800e1984e3125b60decca5f6771e4773e"
+  CRYPTOGRAPHY_VERSAO: "50.0.1"
+  RENDER_PUBLICO: "1"
+
+jobs:
+  planejar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      id: ${{ steps.trabalho.outputs.id }}
+      matriz: ${{ steps.trabalho.outputs.matriz }}
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Python com cryptography
+        run: |
+          python3 -m venv "$HOME/py"
+          "$HOME/py/bin/pip" install -q --disable-pip-version-check "cryptography==${CRYPTOGRAPHY_VERSAO}"
+
+      - name: Decifrar o trabalho e dividir em partes
+        id: trabalho
+        env:
+          RENDER_CHAVE: ${{ secrets.RENDER_CHAVE }}
+          ID_PEDIDO: ${{ github.event.inputs.trabalho }}
+        run: |
+          echo "::add-mask::$RENDER_CHAVE"
+          if [ -z "$RENDER_CHAVE" ]; then echo "falta o secret RENDER_CHAVE neste repositório"; exit 1; fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then ID="$ID_PEDIDO"; else
+            ID=$(git log -1 --format=%s | sed -n 's/^render: //p'); fi
+          case "$ID" in (*[!A-Za-z0-9_-]*|"") echo "id inválido"; exit 1;; esac
+          if [ ! -f "trabalhos/${ID}/trabalho.enc" ]; then
+            git fetch --depth 1 origin fila-render
+            mkdir -p "trabalhos/${ID}"
+            git show "origin/fila-render:trabalhos/${ID}/trabalho.enc" > "trabalhos/${ID}/trabalho.enc"
+          fi
+          echo "id=$ID" >> "$GITHUB_OUTPUT"
+          cd backend && "$HOME/py/bin/python" -m estudio3d.cofre decifrar "../trabalhos/${ID}/trabalho.enc" "$RUNNER_TEMP/trabalho.json"
+          "$HOME/py/bin/python" - "$RUNNER_TEMP/trabalho.json" >> "$GITHUB_OUTPUT" <<'PY'
+          import json, sys
+          j = json.load(open(sys.argv[1]))
+          cenas = j["cenas"]
+          partes = j.get("partes") or [{"k": 1, "cenas": [c["id"] for c in cenas],
+                                        "timeout_min": int(j.get("timeout_min") or 90)}]
+          m = [{"k": int(p["k"]), "timeout_min": max(10, min(90, int(p["timeout_min"]))),
+                "render_min": max(5, min(85, int(p["timeout_min"]) - 4)),
+                "render_s": max(5, min(85, int(p["timeout_min"]) - 4)) * 60 - 45} for p in partes]
+          print("matriz=" + json.dumps(m, separators=(",", ":")))
+          q = {c["id"]: int(c["frames"]) for c in cenas}
+          for p in partes:  # só contagens (nada de texto do trabalho no log público)
+              print(f"parte {int(p['k'])}: {len(p['cenas'])} cenas, {sum(q[i] for i in p['cenas'])} quadros, "
+                    f"limite {int(p['timeout_min'])} min", file=sys.stderr)
+          PY
+          rm -f "$RUNNER_TEMP/trabalho.json"
+
+  render:
+    needs: planejar
+    runs-on: ubuntu-latest
+    name: render (parte ${{ matrix.parte.k }})
+    timeout-minutes: ${{ matrix.parte.timeout_min }}
+    strategy:
+      fail-fast: false
+      matrix:
+        parte: ${{ fromJSON(needs.planejar.outputs.matriz) }}
+    env:
+      ID: ${{ needs.planejar.outputs.id }}
+      MESA_SHADER_CACHE_DIR: /home/runner/.cache/mesa_shader
+      MESA_SHADER_CACHE_MAX_SIZE: 1G
+    steps:
+      - name: Código de render e assets CC0
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Python com cryptography
+        run: |
+          python3 -m venv "$HOME/py"
+          "$HOME/py/bin/pip" install -q --disable-pip-version-check "cryptography==${CRYPTOGRAPHY_VERSAO}"
+
+      - name: Decifrar o trabalho
+        env:
+          RENDER_CHAVE: ${{ secrets.RENDER_CHAVE }}
+        run: |
+          echo "::add-mask::$RENDER_CHAVE"
+          if [ ! -f "trabalhos/${ID}/trabalho.enc" ]; then
+            git fetch --depth 1 origin fila-render
+            mkdir -p "trabalhos/${ID}"
+            git show "origin/fila-render:trabalhos/${ID}/trabalho.enc" > "trabalhos/${ID}/trabalho.enc"
+          fi
+          cd backend && "$HOME/py/bin/python" -m estudio3d.cofre decifrar "../trabalhos/${ID}/trabalho.enc" "$RUNNER_TEMP/trabalho.json"
+          echo "núcleos do runner: $(nproc) · memória: $(free -g | awk '/Mem/{print $2}') GB"
+
+      - name: Cache do Blender ${{ env.BLENDER_VERSAO }}
+        id: cache-blender
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: ~/blender
+          key: blender-${{ env.BLENDER_VERSAO }}-linux-x64
+
+      - name: Cache dos shaders compilados (Mesa)
+        uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4.3.0
+        with:
+          path: /home/runner/.cache/mesa_shader
+          key: mesa-${{ env.BLENDER_VERSAO }}-${{ hashFiles('backend/estudio3d/blender/cena_blender.py') }}
+          restore-keys: mesa-${{ env.BLENDER_VERSAO }}-
+
+      - name: Baixar o Blender (versão fixa, SHA-256 conferido)
+        if: steps.cache-blender.outputs.cache-hit != 'true'
+        run: |
+          ARQ="blender-${BLENDER_VERSAO}-linux-x64.tar.xz"
+          curl -fsSL -o "/tmp/$ARQ" "https://download.blender.org/release/Blender${BLENDER_VERSAO%.*}/$ARQ"
+          echo "${BLENDER_SHA256}  /tmp/$ARQ" | sha256sum -c -
+          mkdir -p ~/blender && tar -xf "/tmp/$ARQ" -C ~/blender --strip-components=1 && rm "/tmp/$ARQ"
+
+      - name: Bibliotecas de OpenGL por software (EEVEE sem GPU)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends libegl1 libegl-mesa0 libgl1-mesa-dri libxi6 libxxf86vm1 \
+            libxfixes3 libxrender1 libxkbcommon0 libsm6 ffmpeg > /dev/null
+
+      - name: Renderizar a parte ${{ matrix.parte.k }}
+        working-directory: backend
+        timeout-minutes: ${{ matrix.parte.render_min }}
+        env:
+          TIMEOUT_S: ${{ matrix.parte.render_s }}
+        run: |
+          export BLENDER_BIN="$HOME/blender/blender"
+          "$BLENDER_BIN" --version | head -1
+          python3 -m estudio3d.render3d "$RUNNER_TEMP/trabalho.json" ../saida --parte ${{ matrix.parte.k }} \
+            | tee "$RUNNER_TEMP/log_parte.txt"
+
+      - name: Cifrar a saída (só .enc no artifact)
+        if: always()
+        working-directory: backend
+        env:
+          RENDER_CHAVE: ${{ secrets.RENDER_CHAVE }}
+        run: |
+          echo "::add-mask::$RENDER_CHAVE"
+          rm -f "$RUNNER_TEMP/trabalho.json"
+          "$HOME/py/bin/python" -m estudio3d.cofre cifrar-pasta ../saida
+
+      - name: Núcleos e segundos por quadro (resumo do run)
+        if: always()
+        run: |
+          python3 - "$RUNNER_TEMP/log_parte.txt" "$(nproc)" "$(ls saida/*.enc 2>/dev/null | wc -l)" >> "$GITHUB_STEP_SUMMARY" <<'PY'
+          import json, sys
+          m = {}
+          try:
+              for linha in open(sys.argv[1], encoding="utf-8"):
+                  if linha.startswith('{"parte"'):
+                      m = json.loads(linha)
+          except OSError:
+              pass
+          print("| parte | núcleos | quadros | s/quadro | segundos | arquivos .enc |")
+          print("|---|---|---|---|---|---|")
+          print(f"| {m.get('parte', '?')} | {sys.argv[2]} | {m.get('quadros', '?')} | {m.get('s_por_quadro', '?')} "
+                f"| {m.get('segundos', '?')} | {sys.argv[3]} |")
+          PY
+
+      - name: Devolver as cenas prontas (artifact cifrado, 1 dia)
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: render-${{ env.ID }}-parte-${{ matrix.parte.k }}
+          path: saida/*.enc
+          retention-days: 1
+          if-no-files-found: warn
