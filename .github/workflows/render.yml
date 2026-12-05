@@ -201,6 +201,8 @@ jobs:
           sudo apt-get install -y -qq --no-install-recommends libegl1 libegl-mesa0 libgl1-mesa-dri libxi6 libxxf86vm1 \
             libxfixes3 libxrender1 libxkbcommon0 libsm6 ffmpeg > /dev/null
 
+      # E7.7a.2: este passo executa o programa do Pincel (cenas 'programa') dentro do Blender. NUNCA ponha o secret no
+      # env dele (o teste tests/test_e7_7a_2.py lê este YAML e confere).
       - name: Renderizar a parte ${{ matrix.parte.k }}
         working-directory: backend
         timeout-minutes: ${{ matrix.parte.render_min }}
@@ -217,10 +219,19 @@ jobs:
         working-directory: backend
         env:
           RENDER_CHAVE: ${{ secrets.RENDER_CHAVE }}
+          PYTHONDONTWRITEBYTECODE: "1"
         run: |
           echo "::add-mask::$RENDER_CHAVE"
           rm -f "$RUNNER_TEMP/trabalho.json"
-          "$HOME/py/bin/python" -m estudio3d.cofre cifrar-pasta ../saida
+          # E7.7a.2: o passo anterior executou o PROGRAMA do Pincel (código gerado por IA, SEM o secret no ambiente).
+          # Antes de usar a chave: nada de bytecode, nenhum arquivo do código de render mudou ou apareceu, e a cifra roda
+          # num Python novo criado aqui (o venv do começo do job podia ter sido tocado).
+          find . -name __pycache__ -prune -exec rm -rf {} +
+          if [ -n "$(git status --porcelain --untracked-files=all -- .)" ]; then
+            echo "o código de render mudou durante o render: cifra abortada"; exit 1; fi
+          python3 -m venv "$RUNNER_TEMP/py_cifra"
+          "$RUNNER_TEMP/py_cifra/bin/pip" install -q --disable-pip-version-check "cryptography==${CRYPTOGRAPHY_VERSAO}"
+          "$RUNNER_TEMP/py_cifra/bin/python" -E -s -m estudio3d.cofre cifrar-pasta ../saida
 
       - name: Núcleos e segundos por quadro (resumo do run)
         if: always()
