@@ -211,6 +211,8 @@ jobs:
         run: |
           export BLENDER_BIN="$HOME/blender/blender"
           "$BLENDER_BIN" --version | head -1
+          # correção 05/dez: sem pipefail o `tee` escondia a falha e o run saía "success" sem nenhuma cena pronta
+          set -o pipefail
           python3 -m estudio3d.render3d "$RUNNER_TEMP/trabalho.json" ../saida --parte ${{ matrix.parte.k }} \
             | tee "$RUNNER_TEMP/log_parte.txt"
 
