@@ -1,0 +1,2468 @@
+{
+ "cozinha": {
+  "ambiente": "interior",
+  "ancoras": {
+   "bancada": {
+    "pos": [
+     -1.5,
+     4.2
+    ],
+    "rot": 180.0
+   },
+   "centro": {
+    "pos": [
+     -1.0,
+     2.6
+    ],
+    "rot": 0.0
+   },
+   "fundo": {
+    "pos": [
+     0.0,
+     4.5
+    ],
+    "rot": 0.0
+   },
+   "lado_d": {
+    "pos": [
+     0.8,
+     3.0
+    ],
+    "rot": -20.0
+   },
+   "lado_e": {
+    "pos": [
+     -2.6,
+     3.0
+    ],
+    "rot": 20.0
+   },
+   "objeto": {
+    "pos": [
+     1.5,
+     1.5
+    ],
+    "rot": 0.0
+   },
+   "palco": {
+    "pos": [
+     -1.0,
+     2.6
+    ],
+    "rot": 0.0
+   }
+  },
+  "chao": {
+   "cor": "#D9A066",
+   "cor2": "#D9A066",
+   "tamanho": 40
+  },
+  "fundo_alvo": [
+   0.0,
+   5.0,
+   1.2
+  ],
+  "luzes": [
+   {
+    "alvo": [
+     0,
+     1.5,
+     0
+    ],
+    "cor": [
+     1,
+     0.95,
+     0.85
+    ],
+    "energia": 260,
+    "pos": [
+     0,
+     1.5,
+     2.9
+    ],
+    "tam": 3,
+    "tipo": "area"
+   }
+  ],
+  "mundo": {
+   "cor_rebatida": "#FFE3BC",
+   "dia": true,
+   "forca_ceu": 0.9,
+   "horizonte": "#A8DDFF",
+   "rebatida": 0.35,
+   "sol": {
+    "cor": "#FFF0D2",
+    "energia": 3.0,
+    "rot": [
+     50,
+     6,
+     40
+    ],
+    "suavidade": 1.0
+   },
+   "zenite": "#1F7FE6"
+  },
+  "nome": "cozinha clara",
+  "paredes": [
+   {
+    "cor": [
+     0.9216,
+     0.7682,
+     0.3564
+    ],
+    "pos": [
+     0,
+     5.5,
+     1.5
+    ],
+    "tam": [
+     9,
+     0.2,
+     3.0
+    ]
+   },
+   {
+    "cor": [
+     0.9216,
+     0.7682,
+     0.3564
+    ],
+    "pos": [
+     -4.5,
+     2.75,
+     1.5
+    ],
+    "tam": [
+     0.2,
+     7.5,
+     3.0
+    ]
+   },
+   {
+    "cor": [
+     0.847872,
+     0.706744,
+     0.327888
+    ],
+    "pos": [
+     4.5,
+     2.75,
+     1.5
+    ],
+    "tam": [
+     0.2,
+     7.5,
+     3.0
+    ]
+   }
+  ],
+  "pecas": [
+   {
+    "escala": 1.0,
+    "modelo": "kitchencabinet",
+    "pos": [
+     -2.5,
+     4.9,
+     0.0
+    ],
+    "rot": 180
+   },
+   {
+    "escala": 1.0,
+    "modelo": "kitchencabinet",
+    "pos": [
+     -1.5,
+     4.9,
+     0.0
+    ],
+    "rot": 180
+   },
+   {
+    "escala": 1.0,
+    "modelo": "kitchensink",
+    "pos": [
+     -0.5,
+     4.9,
+     0.0
+    ],
+    "rot": 180
+   },
+   {
+    "escala": 1.0,
+    "modelo": "kitchenfridge",
+    "pos": [
+     1.0,
+     4.9,
+     0.0
+    ],
+    "rot": 180
+   },
+   {
+    "escala": 1.0,
+    "modelo": "table",
+    "pos": [
+     1.5,
+     1.5,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "chair",
+    "pos": [
+     0.6,
+     1.5,
+     0.0
+    ],
+    "rot": 90
+   },
+   {
+    "escala": 1.0,
+    "modelo": "chair",
+    "pos": [
+     2.4,
+     1.5,
+     0.0
+    ],
+    "rot": -90
+   },
+   {
+    "escala": 1.0,
+    "modelo": "pottedplant",
+    "pos": [
+     3.6,
+     4.6,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "lampsquareceiling",
+    "pos": [
+     0,
+     2.5,
+     2.95
+    ],
+    "rot": 0.0
+   }
+  ]
+ },
+ "oficina": {
+  "ambiente": "interior",
+  "ancoras": {
+   "bancada": {
+    "pos": [
+     -2.5,
+     4.9
+    ],
+    "rot": 180.0
+   },
+   "centro": {
+    "pos": [
+     -1.4,
+     2.4
+    ],
+    "rot": 0.0
+   },
+   "fundo": {
+    "pos": [
+     0.0,
+     5.5
+    ],
+    "rot": 0.0
+   },
+   "lado_d": {
+    "pos": [
+     0.4,
+     2.0
+    ],
+    "rot": -20.0
+   },
+   "lado_e": {
+    "pos": [
+     -3.0,
+     3.0
+    ],
+    "rot": 20.0
+   },
+   "objeto": {
+    "pos": [
+     2.6,
+     2.6
+    ],
+    "rot": 0.0
+   },
+   "palco": {
+    "pos": [
+     -1.4,
+     2.4
+    ],
+    "rot": 0.0
+   }
+  },
+  "chao": {
+   "cor": "#8E959E",
+   "cor2": "#8E959E",
+   "tamanho": 40
+  },
+  "fundo_alvo": [
+   0.0,
+   6.0,
+   1.2
+  ],
+  "luzes": [
+   {
+    "alvo": [
+     0,
+     3,
+     0
+    ],
+    "cor": [
+     1,
+     0.97,
+     0.9
+    ],
+    "energia": 320,
+    "pos": [
+     0,
+     3,
+     3.3
+    ],
+    "tam": 4,
+    "tipo": "area"
+   }
+  ],
+  "mundo": {
+   "cor_rebatida": "#FFE3BC",
+   "dia": true,
+   "forca_ceu": 0.9,
+   "horizonte": "#A8DDFF",
+   "rebatida": 0.35,
+   "sol": {
+    "cor": "#FFF0D2",
+    "energia": 3.0,
+    "rot": [
+     50,
+     6,
+     40
+    ],
+    "suavidade": 1.0
+   },
+   "zenite": "#1F7FE6"
+  },
+  "nome": "oficina/garagem",
+  "paredes": [
+   {
+    "cor": [
+     0.3467,
+     0.5333,
+     0.7682
+    ],
+    "pos": [
+     0,
+     6.5,
+     1.7
+    ],
+    "tam": [
+     11,
+     0.2,
+     3.4
+    ]
+   },
+   {
+    "cor": [
+     0.3467,
+     0.5333,
+     0.7682
+    ],
+    "pos": [
+     -5.5,
+     3.25,
+     1.7
+    ],
+    "tam": [
+     0.2,
+     8.5,
+     3.4
+    ]
+   },
+   {
+    "cor": [
+     0.318964,
+     0.490636,
+     0.706744
+    ],
+    "pos": [
+     5.5,
+     3.25,
+     1.7
+    ],
+    "tam": [
+     0.2,
+     8.5,
+     3.4
+    ]
+   }
+  ],
+  "pecas": [
+   {
+    "escala": 1.0,
+    "modelo": "desk",
+    "pos": [
+     -2.5,
+     5.6,
+     0.0
+    ],
+    "rot": 180
+   },
+   {
+    "escala": 1.0,
+    "modelo": "cardboardboxclosed",
+    "pos": [
+     -4.2,
+     5.7,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "cardboardboxopen",
+    "pos": [
+     -4.2,
+     4.9,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "cor": [
+     1.0,
+     0.4452,
+     0.0137
+    ],
+    "escala": 1.0,
+    "modelo": "hatchback_sports",
+    "pos": [
+     2.6,
+     2.6,
+     0.0
+    ],
+    "rot": -30
+   },
+   {
+    "escala": 1.0,
+    "modelo": "radio",
+    "pos": [
+     -2.2,
+     5.6,
+     0.8
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "trashcan",
+    "pos": [
+     4.6,
+     5.6,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "construction_cone",
+    "pos": [
+     0.5,
+     4.8,
+     0.0
+    ],
+    "rot": 0.0
+   }
+  ]
+ },
+ "pista": {
+  "ambiente": "exterior",
+  "ancoras": {
+   "cabeceira": {
+    "pos": [
+     0.0,
+     -30.0
+    ],
+    "rot": 0.0
+   },
+   "centro": {
+    "pos": [
+     -7.2,
+     -1.0
+    ],
+    "rot": 15.0
+   },
+   "ceu": {
+    "pos": [
+     0.0,
+     14.0,
+     7.0
+    ],
+    "rot": 0.0
+   },
+   "fundo": {
+    "pos": [
+     0.0,
+     40.0
+    ],
+    "rot": 0.0
+   },
+   "grama_longe": {
+    "pos": [
+     -10.5,
+     9.0
+    ],
+    "rot": 40.0
+   },
+   "lado_d": {
+    "pos": [
+     -4.9,
+     -2.2
+    ],
+    "rot": -10.0
+   },
+   "lado_e": {
+    "pos": [
+     -9.6,
+     1.0
+    ],
+    "rot": 25.0
+   },
+   "objeto": {
+    "pos": [
+     0.0,
+     6.0
+    ],
+    "rot": 0.0
+   },
+   "palco": {
+    "pos": [
+     -7.2,
+     -1.0
+    ],
+    "rot": 15.0
+   },
+   "pista": {
+    "pos": [
+     0.0,
+     -6.0
+    ],
+    "rot": 0.0
+   }
+  },
+  "chao": {
+   "cor": "#4DBE3A",
+   "cor2": "#6ED64C",
+   "tamanho": 320
+  },
+  "fundo_alvo": [
+   0.0,
+   40.0,
+   3.0
+  ],
+  "luzes": [],
+  "mundo": {
+   "cor_rebatida": "#FFE3BC",
+   "dia": true,
+   "forca_ceu": 0.9,
+   "horizonte": "#A8DDFF",
+   "rebatida": 0.35,
+   "sol": {
+    "cor": "#FFF0D2",
+    "energia": 3.0,
+    "rot": [
+     50,
+     6,
+     40
+    ],
+    "suavidade": 1.0
+   },
+   "zenite": "#1F7FE6"
+  },
+  "nome": "pista de aeroporto de dia",
+  "paredes": [
+   {
+    "cor": [
+     0.075,
+     0.08,
+     0.09
+    ],
+    "pos": [
+     0,
+     40,
+     0.01
+    ],
+    "tam": [
+     12,
+     200,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     -40,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     -32,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     -24,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     -16,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     -8,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     0,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     8,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     16,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     24,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     32,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     40,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     48,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     56,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     64,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     72,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     80,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     88,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     96,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     104,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     112,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     120,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     128,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     0,
+     136,
+     0.025
+    ],
+    "tam": [
+     0.4,
+     3.2,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     -5.4,
+     40,
+     0.025
+    ],
+    "tam": [
+     0.3,
+     200,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     5.4,
+     40,
+     0.025
+    ],
+    "tam": [
+     0.3,
+     200,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     -1.1,
+     -30,
+     0.025
+    ],
+    "tam": [
+     0.45,
+     6.0,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     -1.85,
+     -30,
+     0.025
+    ],
+    "tam": [
+     0.45,
+     6.0,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     -2.6,
+     -30,
+     0.025
+    ],
+    "tam": [
+     0.45,
+     6.0,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     -3.35,
+     -30,
+     0.025
+    ],
+    "tam": [
+     0.45,
+     6.0,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     -4.1,
+     -30,
+     0.025
+    ],
+    "tam": [
+     0.45,
+     6.0,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     1.1,
+     -30,
+     0.025
+    ],
+    "tam": [
+     0.45,
+     6.0,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     1.85,
+     -30,
+     0.025
+    ],
+    "tam": [
+     0.45,
+     6.0,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     2.6,
+     -30,
+     0.025
+    ],
+    "tam": [
+     0.45,
+     6.0,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     3.35,
+     -30,
+     0.025
+    ],
+    "tam": [
+     0.45,
+     6.0,
+     0.02
+    ]
+   },
+   {
+    "cor": [
+     0.92,
+     0.92,
+     0.9
+    ],
+    "pos": [
+     4.1,
+     -30,
+     0.025
+    ],
+    "tam": [
+     0.45,
+     6.0,
+     0.02
+    ]
+   }
+  ],
+  "pecas": [
+   {
+    "escala": 1.0,
+    "modelo": "building_type_a",
+    "pos": [
+     -26,
+     60,
+     0.0
+    ],
+    "rot": 90
+   },
+   {
+    "escala": 1.0,
+    "modelo": "building_type_c",
+    "pos": [
+     -27,
+     76,
+     0.0
+    ],
+    "rot": 90
+   },
+   {
+    "escala": 1.0,
+    "modelo": "building_type_e",
+    "pos": [
+     -26,
+     92,
+     0.0
+    ],
+    "rot": 90
+   },
+   {
+    "escala": 1.0,
+    "modelo": "building_type_b",
+    "pos": [
+     27,
+     66,
+     0.0
+    ],
+    "rot": -90
+   },
+   {
+    "escala": 1.0,
+    "modelo": "building_type_d",
+    "pos": [
+     27,
+     84,
+     0.0
+    ],
+    "rot": -90
+   },
+   {
+    "escala": 1.0,
+    "modelo": "building_type_g",
+    "pos": [
+     30,
+     102,
+     0.0
+    ],
+    "rot": -90
+   },
+   {
+    "escala": 1.0,
+    "modelo": "tree_large",
+    "pos": [
+     -14,
+     26,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "tree_small",
+    "pos": [
+     -12,
+     10,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.2,
+    "modelo": "tree_large",
+    "pos": [
+     15,
+     30,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "tree_small",
+    "pos": [
+     13,
+     6,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.3,
+    "modelo": "tree_large",
+    "pos": [
+     -18,
+     48,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "tree_large",
+    "pos": [
+     19,
+     52,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "construction_cone",
+    "pos": [
+     6.3,
+     -4.0,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "construction_cone",
+    "pos": [
+     6.3,
+     4.0,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "construction_cone",
+    "pos": [
+     6.3,
+     12.0,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "plant_bushlarge",
+    "pos": [
+     -10,
+     -2,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "plant_bush",
+    "pos": [
+     -8.6,
+     6,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "fence_1x3",
+    "pos": [
+     -16,
+     2,
+     0.0
+    ],
+    "rot": 90
+   },
+   {
+    "escala": 1.0,
+    "modelo": "fence_1x3",
+    "pos": [
+     -16,
+     10,
+     0.0
+    ],
+    "rot": 90
+   },
+   {
+    "escala": 1.0,
+    "modelo": "grass_large",
+    "pos": [
+     -7.5,
+     0.5,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "grass_large",
+    "pos": [
+     -9.0,
+     -3.5,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "grass_large",
+    "pos": [
+     8.5,
+     4.0,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "rock_smalla",
+    "pos": [
+     -11.5,
+     3.5,
+     0.0
+    ],
+    "rot": 0.0
+   }
+  ]
+ },
+ "quintal": {
+  "ambiente": "exterior",
+  "ancoras": {
+   "banco": {
+    "pos": [
+     6.2,
+     2.0
+    ],
+    "rot": -90.0
+   },
+   "centro": {
+    "pos": [
+     0.0,
+     1.0
+    ],
+    "rot": 0.0
+   },
+   "fundo": {
+    "pos": [
+     0.0,
+     12.0
+    ],
+    "rot": 0.0
+   },
+   "lado_d": {
+    "pos": [
+     2.6,
+     2.0
+    ],
+    "rot": -25.0
+   },
+   "lado_e": {
+    "pos": [
+     -2.6,
+     2.0
+    ],
+    "rot": 25.0
+   },
+   "muro": {
+    "pos": [
+     0.0,
+     6.4
+    ],
+    "rot": 180.0
+   },
+   "objeto": {
+    "pos": [
+     1.2,
+     4.0
+    ],
+    "rot": 0.0
+   },
+   "palco": {
+    "pos": [
+     0.0,
+     1.0
+    ],
+    "rot": 0.0
+   }
+  },
+  "chao": {
+   "cor": "#4DBE3A",
+   "cor2": "#6ED64C",
+   "tamanho": 320
+  },
+  "fundo_alvo": [
+   0.0,
+   12.0,
+   2.0
+  ],
+  "luzes": [],
+  "mundo": {
+   "cor_rebatida": "#FFE3BC",
+   "dia": true,
+   "forca_ceu": 0.9,
+   "horizonte": "#A8DDFF",
+   "rebatida": 0.35,
+   "sol": {
+    "cor": "#FFF0D2",
+    "energia": 3.0,
+    "rot": [
+     50,
+     6,
+     40
+    ],
+    "suavidade": 1.0
+   },
+   "zenite": "#1F7FE6"
+  },
+  "nome": "quintal com muro de dia",
+  "paredes": [
+   {
+    "cor": [
+     0.6939,
+     0.5711,
+     0.3864
+    ],
+    "pos": [
+     0,
+     7.0,
+     1.1
+    ],
+    "tam": [
+     18,
+     0.35,
+     2.2
+    ]
+   },
+   {
+    "cor": [
+     0.6939,
+     0.5711,
+     0.3864
+    ],
+    "pos": [
+     -9,
+     0,
+     1.1
+    ],
+    "tam": [
+     0.35,
+     14,
+     2.2
+    ]
+   },
+   {
+    "cor": [
+     0.6939,
+     0.5711,
+     0.3864
+    ],
+    "pos": [
+     9,
+     0,
+     1.1
+    ],
+    "tam": [
+     0.35,
+     14,
+     2.2
+    ]
+   },
+   {
+    "cor": [
+     0.4851,
+     0.3613,
+     0.2086
+    ],
+    "pos": [
+     0,
+     7.0,
+     2.25
+    ],
+    "tam": [
+     18.2,
+     0.45,
+     0.1
+    ]
+   }
+  ],
+  "pecas": [
+   {
+    "escala": 1.0,
+    "modelo": "building_type_b",
+    "pos": [
+     0,
+     15,
+     0.0
+    ],
+    "rot": 180
+   },
+   {
+    "escala": 1.0,
+    "modelo": "building_type_f",
+    "pos": [
+     -14,
+     16,
+     0.0
+    ],
+    "rot": 180
+   },
+   {
+    "escala": 1.0,
+    "modelo": "building_type_h",
+    "pos": [
+     14,
+     17,
+     0.0
+    ],
+    "rot": 180
+   },
+   {
+    "escala": 1.0,
+    "modelo": "tree_large",
+    "pos": [
+     -6.5,
+     4.5,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "planter",
+    "pos": [
+     5.5,
+     5.8,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "planter",
+    "pos": [
+     3.2,
+     5.8,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "plant_bush",
+    "pos": [
+     -7.5,
+     -2,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "grass_large",
+    "pos": [
+     4,
+     1,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "grass_large",
+    "pos": [
+     -3,
+     -2.5,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "path_long",
+    "pos": [
+     1.5,
+     0.5,
+     0.0
+    ],
+    "rot": 0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "bench",
+    "pos": [
+     6.2,
+     2.0,
+     0.0
+    ],
+    "rot": -90
+   }
+  ]
+ },
+ "rua_dia": {
+  "ambiente": "exterior",
+  "ancoras": {
+   "carro": {
+    "pos": [
+     2.3,
+     13.5
+    ],
+    "rot": 180.0
+   },
+   "centro": {
+    "pos": [
+     -3.4,
+     1.5
+    ],
+    "rot": 10.0
+   },
+   "fundo": {
+    "pos": [
+     0.0,
+     20.0
+    ],
+    "rot": 0.0
+   },
+   "lado_d": {
+    "pos": [
+     -1.6,
+     0.5
+    ],
+    "rot": -15.0
+   },
+   "lado_e": {
+    "pos": [
+     -4.6,
+     4.0
+    ],
+    "rot": 30.0
+   },
+   "objeto": {
+    "pos": [
+     1.2,
+     6.0
+    ],
+    "rot": 0.0
+   },
+   "palco": {
+    "pos": [
+     -3.4,
+     1.5
+    ],
+    "rot": 10.0
+   },
+   "rua": {
+    "pos": [
+     0.5,
+     4.0
+    ],
+    "rot": 0.0
+   }
+  },
+  "chao": {
+   "cor": "#4DBE3A",
+   "cor2": "#6ED64C",
+   "tamanho": 320
+  },
+  "fundo_alvo": [
+   0.0,
+   25.0,
+   2.0
+  ],
+  "luzes": [],
+  "mundo": {
+   "cor_rebatida": "#FFE3BC",
+   "dia": true,
+   "forca_ceu": 0.9,
+   "horizonte": "#A8DDFF",
+   "rebatida": 0.35,
+   "sol": {
+    "cor": "#FFF0D2",
+    "energia": 3.0,
+    "rot": [
+     50,
+     6,
+     40
+    ],
+    "suavidade": 1.0
+   },
+   "zenite": "#1F7FE6"
+  },
+  "nome": "rua de bairro de dia",
+  "paredes": [],
+  "pecas": [
+   {
+    "escala": 1.0,
+    "modelo": "road_straight",
+    "pos": [
+     0,
+     -7.5,
+     0.01
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "road_straight",
+    "pos": [
+     0,
+     0,
+     0.01
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "road_straight",
+    "pos": [
+     0,
+     7.5,
+     0.01
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "road_straight",
+    "pos": [
+     0,
+     15,
+     0.01
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "road_straight",
+    "pos": [
+     0,
+     22.5,
+     0.01
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "road_straight",
+    "pos": [
+     0,
+     30,
+     0.01
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "building_type_a",
+    "pos": [
+     -10.5,
+     2,
+     0.0
+    ],
+    "rot": 90
+   },
+   {
+    "escala": 1.0,
+    "modelo": "building_type_c",
+    "pos": [
+     -10.5,
+     12,
+     0.0
+    ],
+    "rot": 90
+   },
+   {
+    "escala": 1.0,
+    "modelo": "building_type_e",
+    "pos": [
+     -10.5,
+     22,
+     0.0
+    ],
+    "rot": 90
+   },
+   {
+    "escala": 1.0,
+    "modelo": "building_type_b",
+    "pos": [
+     10.5,
+     6,
+     0.0
+    ],
+    "rot": -90
+   },
+   {
+    "escala": 1.0,
+    "modelo": "building_type_d",
+    "pos": [
+     10.5,
+     17,
+     0.0
+    ],
+    "rot": -90
+   },
+   {
+    "escala": 1.0,
+    "modelo": "building_type_g",
+    "pos": [
+     10.5,
+     28,
+     0.0
+    ],
+    "rot": -90
+   },
+   {
+    "escala": 1.0,
+    "modelo": "tree_large",
+    "pos": [
+     -5.6,
+     7.5,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "tree_small",
+    "pos": [
+     5.8,
+     -1,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "tree_large",
+    "pos": [
+     6.0,
+     12,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "light_square",
+    "pos": [
+     -4.4,
+     5.5,
+     0.0
+    ],
+    "rot": -90
+   },
+   {
+    "cor": [
+     0.807,
+     0.0561,
+     0.0423
+    ],
+    "escala": 1.0,
+    "modelo": "sedan",
+    "pos": [
+     2.3,
+     13.5,
+     0.0
+    ],
+    "rot": 180
+   },
+   {
+    "escala": 1.0,
+    "modelo": "fence_low",
+    "pos": [
+     -6.0,
+     -2,
+     0.0
+    ],
+    "rot": 90
+   },
+   {
+    "escala": 1.0,
+    "modelo": "electricity_pole",
+    "pos": [
+     5.2,
+     3.0,
+     0.0
+    ],
+    "rot": 0.0
+   }
+  ]
+ },
+ "sala": {
+  "ambiente": "interior",
+  "ancoras": {
+   "centro": {
+    "pos": [
+     -1.4,
+     2.4
+    ],
+    "rot": 0.0
+   },
+   "fundo": {
+    "pos": [
+     0.0,
+     4.5
+    ],
+    "rot": 0.0
+   },
+   "lado_d": {
+    "pos": [
+     1.6,
+     3.0
+    ],
+    "rot": -20.0
+   },
+   "lado_e": {
+    "pos": [
+     -2.6,
+     3.0
+    ],
+    "rot": 20.0
+   },
+   "objeto": {
+    "pos": [
+     0.0,
+     2.6
+    ],
+    "rot": 0.0
+   },
+   "palco": {
+    "pos": [
+     -1.4,
+     2.4
+    ],
+    "rot": 0.0
+   },
+   "sofa": {
+    "pos": [
+     0.0,
+     4.0
+    ],
+    "rot": 0.0
+   }
+  },
+  "chao": {
+   "cor": "#C98C5A",
+   "cor2": "#C98C5A",
+   "tamanho": 40
+  },
+  "fundo_alvo": [
+   0.0,
+   5.0,
+   1.2
+  ],
+  "luzes": [
+   {
+    "alvo": [
+     0,
+     2.0,
+     0
+    ],
+    "cor": [
+     1,
+     0.96,
+     0.88
+    ],
+    "energia": 240,
+    "pos": [
+     0,
+     2.0,
+     2.9
+    ],
+    "tam": 3,
+    "tipo": "area"
+   }
+  ],
+  "mundo": {
+   "cor_rebatida": "#FFE3BC",
+   "dia": true,
+   "forca_ceu": 0.9,
+   "horizonte": "#A8DDFF",
+   "rebatida": 0.35,
+   "sol": {
+    "cor": "#FFF0D2",
+    "energia": 3.0,
+    "rot": [
+     50,
+     6,
+     40
+    ],
+    "suavidade": 1.0
+   },
+   "zenite": "#1F7FE6"
+  },
+  "nome": "sala de estar clara",
+  "paredes": [
+   {
+    "cor": [
+     0.521,
+     0.7682,
+     0.6724
+    ],
+    "pos": [
+     0,
+     5.5,
+     1.5
+    ],
+    "tam": [
+     9,
+     0.2,
+     3.0
+    ]
+   },
+   {
+    "cor": [
+     0.521,
+     0.7682,
+     0.6724
+    ],
+    "pos": [
+     -4.5,
+     2.75,
+     1.5
+    ],
+    "tam": [
+     0.2,
+     7.5,
+     3.0
+    ]
+   },
+   {
+    "cor": [
+     0.47932,
+     0.706744,
+     0.618608
+    ],
+    "pos": [
+     4.5,
+     2.75,
+     1.5
+    ],
+    "tam": [
+     0.2,
+     7.5,
+     3.0
+    ]
+   }
+  ],
+  "pecas": [
+   {
+    "escala": 1.0,
+    "modelo": "loungesofa",
+    "pos": [
+     0,
+     4.2,
+     0.0
+    ],
+    "rot": 180
+   },
+   {
+    "escala": 1.0,
+    "modelo": "tablecoffee",
+    "pos": [
+     0,
+     2.6,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "televisionmodern",
+    "pos": [
+     0,
+     0.2,
+     0.0
+    ],
+    "rot": 0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "rugrectangle",
+    "pos": [
+     0,
+     2.6,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "pottedplant",
+    "pos": [
+     3.2,
+     4.6,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "bookcaseopen",
+    "pos": [
+     -3.6,
+     4.8,
+     0.0
+    ],
+    "rot": 180
+   },
+   {
+    "escala": 1.0,
+    "modelo": "lamproundtable",
+    "pos": [
+     2.2,
+     4.4,
+     0.0
+    ],
+    "rot": 0.0
+   }
+  ]
+ },
+ "sitio": {
+  "ambiente": "exterior",
+  "ancoras": {
+   "centro": {
+    "pos": [
+     0.0,
+     1.0
+    ],
+    "rot": 0.0
+   },
+   "cerca": {
+    "pos": [
+     0.0,
+     5.4
+    ],
+    "rot": 180.0
+   },
+   "fundo": {
+    "pos": [
+     0.0,
+     14.0
+    ],
+    "rot": 0.0
+   },
+   "lado_d": {
+    "pos": [
+     2.6,
+     2.0
+    ],
+    "rot": -25.0
+   },
+   "lado_e": {
+    "pos": [
+     -2.6,
+     2.0
+    ],
+    "rot": 25.0
+   },
+   "objeto": {
+    "pos": [
+     1.5,
+     3.5
+    ],
+    "rot": 0.0
+   },
+   "palco": {
+    "pos": [
+     0.0,
+     1.0
+    ],
+    "rot": 0.0
+   }
+  },
+  "chao": {
+   "cor": "#4DBE3A",
+   "cor2": "#6ED64C",
+   "tamanho": 320
+  },
+  "fundo_alvo": [
+   0.0,
+   15.0,
+   2.0
+  ],
+  "luzes": [],
+  "mundo": {
+   "cor_rebatida": "#FFE3BC",
+   "dia": true,
+   "forca_ceu": 0.9,
+   "horizonte": "#A8DDFF",
+   "rebatida": 0.35,
+   "sol": {
+    "cor": "#FFF0D2",
+    "energia": 3.0,
+    "rot": [
+     50,
+     6,
+     40
+    ],
+    "suavidade": 1.0
+   },
+   "zenite": "#1F7FE6"
+  },
+  "nome": "campo/sítio de dia",
+  "paredes": [],
+  "pecas": [
+   {
+    "escala": 1.2,
+    "modelo": "tree_oak_dark",
+    "pos": [
+     -8,
+     9,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.3,
+    "modelo": "tree_default_dark",
+    "pos": [
+     9,
+     12,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "tree_large",
+    "pos": [
+     -12,
+     20,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "fence_1x3",
+    "pos": [
+     -4,
+     6,
+     0.0
+    ],
+    "rot": 0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "fence_1x3",
+    "pos": [
+     0,
+     6,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "fence_1x3",
+    "pos": [
+     4,
+     6,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "path_stone",
+    "pos": [
+     0,
+     -1,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "path_stone",
+    "pos": [
+     0.4,
+     1.5,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "rock_largea",
+    "pos": [
+     7,
+     3,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "plant_bushlarge",
+    "pos": [
+     -6,
+     2,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "grass_large",
+    "pos": [
+     3,
+     0,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "grass_large",
+    "pos": [
+     -2.5,
+     -2,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "stump_old",
+    "pos": [
+     5.5,
+     -1.5,
+     0.0
+    ],
+    "rot": 0.0
+   },
+   {
+    "escala": 1.0,
+    "modelo": "building_type_h",
+    "pos": [
+     0,
+     18,
+     0.0
+    ],
+    "rot": 180
+   },
+   {
+    "escala": 1.0,
+    "modelo": "mushroom_redgroup",
+    "pos": [
+     -4.5,
+     -1,
+     0.0
+    ],
+    "rot": 0.0
+   }
+  ]
+ }
+}
